@@ -1,11 +1,11 @@
 {
-  "latest_version": "v413",
-  "minimum_version": "v413",
-  "download_url": "https://github.com/Rein0527/CARDTRADELIB_RELEASE/releases/download/v413/CARDTRADELIB.exe",
-  "sha256": "ef852ae54874aaeae46f06a9ad34e0f413c539e29bb19d623e4ddf381a51132b",
-  "file_name": "CARDTRADELIB.exe",
+  "latest_version": "v415",
+  "minimum_version": "v415",
+  "download_url": "https://github.com/Rein0527/CARDTRADELIB_RELEASE/releases/download/v415/CardTradeLib.exe",
+  "sha256": "46574030edef1164091a76a60725894faf6c650909846018e53a62fd4e654811",
+  "file_name": "CardTradeLib.exe",
   "force_update": true,
   "notes": [
-    "v413"
+    "v415"
   ]
 }
